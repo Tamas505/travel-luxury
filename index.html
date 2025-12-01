@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luxury Travel - Elegáns utazások</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Luxury Travel – elegáns, prémium utazások válogatott úti célokra.">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="logo">LUX<span>TRAVEL</span></div>
+      <nav class="menu">
+        <a href="#destinations">Úti célok</a>
+        <a href="#offers">Ajánlatok</a>
+        <a href="#contact">Kapcsolat</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Fedezd fel a világot luxus módon</h1>
+      <p>Válogatott úti célok, kényelmes utazás, felejthetetlen élmények.</p>
+      <a class="btn primary" href="#destinations">Úti célok megtekintése</a>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS -->
+  <section id="destinations" class="section">
+    <div class="container">
+      <h2 class="section-title">Kiemelt úti célok</h2>
+
+      <div class="grid">
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Párizs">
+          <div class="card-body">
+            <h3>Párizs</h3>
+            <p>A romantika városa, luxus butik hotelekkel és kiváló éttermekkel.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Maldiv-szigetek">
+          <div class="card-body">
+            <h3>Maldiv-szigetek</h3>
+            <p>Fehér homok, tenger feletti villák, és páratlan kényelem.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98" alt="New York">
+          <div class="card-body">
+            <h3>New York</h3>
+            <p>A nagyváros luxusa: felhőkarcolók, rooftop bárok, prémium szállodák.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFERS -->
+  <section id="offers" class="section">
+    <div class="container">
+      <h2 class="section-title">Exkluzív ajánlatok</h2>
+
+      <div class="offer-box reveal">
+        <h3>Luxus európai körutazás</h3>
+        <p>7 nap, 4 város, privát sofőrrel és 5 csillagos szállodákkal.</p>
+        <a class="btn ghost" href="#contact">Érdekel</a>
+      </div>
+
+      <div class="offer-box reveal">
+        <h3>Karib-tengeri hajóút</h3>
+        <p>All-inclusive szolgáltatások, prémium kabinok és tengeri programok.</p>
+        <a class="btn ghost" href="#contact">Érdekel</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Lépj kapcsolatba velünk</h2>
+      <p>Kérdezz az ajánlatainkról, vagy kérj személyre szabott útitervet:</p>
+
+      <p class="contact-mail">
+        <a href="mailto:fractal5055@gmail.com">fractal5055@gmail.com</a>
+      </p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Luxury Travel – Élmények felsőfokon</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
